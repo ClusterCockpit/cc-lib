@@ -15,7 +15,7 @@ require (
 	github.com/prometheus/client_golang v1.25.0
 	github.com/questdb/go-questdb-client/v4 v4.3.1
 	github.com/santhosh-tekuri/jsonschema/v5 v5.3.1
-	github.com/stmcginnis/gofish v0.27.0
+	github.com/stmcginnis/gofish v0.28.0
 )
 
 require (
